@@ -1,0 +1,206 @@
+<!doctype html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>클로드 출입금지 구역 뚫기 — Agent Reach 설치 문장 + 질문 100개 사전 | AI MONSTER</title><meta name='robots' content='noindex'><style>
+:root{--bg:#fff;--fg:#1b1b1b;--mut:#6b6b6b;--card:#f4f6f5;--line:#dfe4e1;--g:#5f8f00;--gl:#c4fa3c;--note:#fff7e0;--noteb:#f0a800}
+@media(prefers-color-scheme:dark){:root{--bg:#0b0b0b;--fg:#ececec;--mut:#9a9a9a;--card:#171717;--line:#2a2a2a;--g:#c4fa3c;--note:#2a2410;--noteb:#f0a800}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Pretendard Variable',Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;line-height:1.7;font-size:17px;word-break:keep-all}
+.hd{background:#060606;color:#fff;padding:18px 20px;display:flex;align-items:center;gap:12px}
+.hd img{width:44px;height:44px;border-radius:50%}.hd b{font-size:16px}.hd i{display:block;font-style:normal;color:#c4fa3c;font-size:13px;font-weight:700}
+main{max-width:720px;margin:0 auto;padding:22px 20px 70px}
+h1{font-size:25px;line-height:1.3;margin:6px 0 14px;border-left:6px solid var(--gl);padding-left:12px;font-weight:800;letter-spacing:-.03em}
+h2{font-size:19px;margin:30px 0 10px;font-weight:800;background:#060606;color:#fff;padding:8px 14px;border-radius:8px}
+h3{font-size:17.5px;margin:22px 0 6px;font-weight:800}
+p{margin:0 0 12px}ul,ol{padding-left:22px;margin:0 0 14px}li{margin-bottom:6px}
+ul.ck{list-style:none;padding-left:0}
+ul.ck li{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer}
+.bx{flex:none;width:24px;height:24px;border:2px solid var(--fg);border-radius:6px;margin-top:2px;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800;color:#061}
+ul.ck li.on .bx{background:var(--gl);border-color:var(--gl)}ul.ck li.on .bx::after{content:'✓'}
+ul.ck li.on{opacity:.62}
+.cw{position:relative;margin:0 0 14px}
+pre{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;word-break:break-all;font-family:Consolas,'D2Coding',monospace;font-size:14.5px;line-height:1.6;overflow:auto}
+.cp{position:absolute;right:8px;top:8px;border:0;border-radius:8px;background:#060606;color:#c4fa3c;font-weight:700;font-size:13px;padding:7px 12px;cursor:pointer}
+code{background:var(--card);border-radius:5px;padding:1px 6px;font-family:Consolas,'D2Coding',monospace;font-size:.9em}
+.q{background:var(--note);border-left:5px solid var(--noteb);padding:12px 14px;border-radius:8px;margin:0 0 14px;font-size:15.5px}
+a{color:var(--g)}
+footer{margin-top:34px;color:var(--mut);font-size:13.5px;border-top:1px solid var(--line);padding-top:14px}
+footer a{overflow-wrap:anywhere;word-break:break-all}
+</style></head><body><div class='hd'><img src='data:image/png;base64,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' alt=''><div><b>AI MONSTER</b><i>@ai_monster.kr</i></div></div><main><h1>클로드 출입금지 구역 뚫기 — Agent Reach 설치 문장 + 질문 100개 사전</h1>
+<p>깃허브 별 11.7만 개 무료 도구 <b>Agent Reach</b>(2026-12-03 기준 최신 v1.6.1)를 깔면 클로드가 유튜브 자막·레딧·깃허브·웹을 직접 찾아 열고 읽어요. AI MONSTER가 12월 3일 실제로 깔고 로그인 없이 12번 시켜 본 결과를 바탕으로 정리했어요.</p>
+<h2>1. 설치 (문장 한 줄)</h2>
+<p><b>클로드 코드</b>(또는 명령을 실행할 수 있는 AI)에 아래 문장을 그대로 붙여 넣으세요.</p>
+<div class="cw"><pre>이 문서대로 Agent Reach 설치해 줘: https://github.com/Panniantong/Agent-Reach/blob/main/docs/install.md</pre><button class="cp" type="button">복사</button></div>
+<ul>
+<li>실제로는 <code>uv tool install …/agent-reach.zip</code> → <code>agent-reach setup</code> 두 줄이 돌아가요. AI가 알아서 해요.</li>
+<li>⚠️ PyPI의 <code>agent-reach</code>는 다른 프로그램이에요. 꼭 위 깃허브 주소로 설치하세요.</li>
+<li>설치하면 유튜브·깃허브·웹·레딧(찾기)·V2EX가 로그인 없이 바로 돼요. API 요금 0원.</li>
+</ul>
+<h2>2. 우리가 직접 12번 시켜 본 결과 (12-03, 로그인 없이)</h2>
+<p>| 한 일 | 결과 | 시간 |</p>
+<p>|---|---|---|</p>
+<p>| 유튜브 &#x27;에어프라이어 후회&#x27; 영상 찾기 | ✅ 5개 | 5.9초 |</p>
+<p>| 유튜브 &#x27;아이폰 17 리뷰&#x27; 영상 찾기 | ✅ 5개 | 7.8초 |</p>
+<p>| 6분 44초 영상 자막 통째로 읽기 | ✅ 4,143자 | 4초 |</p>
+<p>| 레딧 &#x27;서울 겨울 여행 팁&#x27; 글 찾기 | ✅ 5개 | 1.8초 |</p>
+<p>| 레딧 &#x27;로봇청소기 추천&#x27; 글 찾기 | ✅ 5개 | 2.2초 |</p>
+<p>| 레딧 글 본문·댓글 열기 | ❌ 레딧이 차단(로그인 필요) | - |</p>
+<p>| 깃허브 &#x27;한국어 AI 도구&#x27; 찾기 | ✅ 5개 | 3.8초 |</p>
+<p>| 깃허브 저장소 설명서 읽기 | ✅ | 1.7초 |</p>
+<p>| 웹 &#x27;12월 다이소 신상&#x27; 찾기 | ✅ 5개 | 1.8초 |</p>
+<p>| 웹 &#x27;겨울 전기요금 아끼는 법&#x27; 찾기 | ✅ 5개 | 1.2초 |</p>
+<p>| X &#x27;Claude&#x27; 반응 찾기 | ❌ 크롬 확장 설치 필요 | - |</p>
+<p>| 인스타 &#x27;AI 카드뉴스&#x27; 찾기 | ❌ 크롬 확장 + 로그인 필요 | - |</p>
+<p><b>정리:</b> 유튜브·깃허브·웹은 깔자마자 다 돼요. 레딧은 &#x27;찾기&#x27;까지, X·인스타는 설정이 더 필요해요.</p>
+<h2>3. 막혔을 때</h2>
+<ul>
+<li><b>레딧 본문이 &#x27;blocked by network security&#x27;로 나올 때:</b> 레딧이 막은 거예요. 찾기 결과(제목·링크)는 그대로 쓰고, 본문까지 필요하면 <code>agent-reach login reddit</code> 으로 <b>내가 직접</b> 로그인하세요.</li>
+<li><b>X·인스타가 &#x27;OpenCLI 확장을 기다리는 중&#x27;에서 멈출 때:</b> Agent Reach 전용 브라우저 창에서 &#x27;Chrome에 추가&#x27;를 누른 뒤 <code>agent-reach browser setup</code> 을 다시 실행하세요. 인스타는 그다음 <code>agent-reach login instagram</code> 으로 내 계정 로그인이 필요해요.</li>
+<li><b>로그인은 꼭 내가 직접.</b> AI에게 비밀번호를 알려 주지 마세요. Agent Reach도 &#x27;읽기만&#x27; 하고 글쓰기·좋아요·DM은 하지 않아요.</li>
+<li><b>어디까지 되는지 확인:</b> <code>agent-reach doctor --text</code></li>
+<li><b>지우고 싶을 때:</b> <code>agent-reach uninstall --dry-run</code> 으로 뭐가 지워지는지 먼저 보고 <code>agent-reach uninstall</code>.</li>
+</ul>
+<h2>4. 이렇게 시키면 돼요 — 질문 100개</h2>
+<p>○○ 자리만 바꿔서 클로드에게 그대로 말하면 돼요. 앞에 <b>&#x27;Agent Reach로&#x27;</b> 를 붙이면 더 확실해요.</p>
+<h3>쇼핑·살림 (사기 전에 후회 막기)</h3>
+<ol>
+<li>유튜브에서 &#x27;○○ 후회&#x27; 영상 5개 찾아서 자막 읽고, 사람들이 공통으로 말한 단점만 모아 줘</li>
+<li>유튜브 &#x27;○○ 1년 사용기&#x27; 영상 3개 자막 읽고 장점·단점 표로 정리해 줘</li>
+<li>&#x27;○○ vs △△ 비교&#x27; 영상 찾아서 자막 기준으로 누가 어떤 사람에게 맞는지 정리해 줘</li>
+<li>레딧에서 &#x27;○○ worth it&#x27; 글 찾아서 제목들로 해외 반응 분위기 요약해 줘</li>
+<li>웹에서 이번 달 다이소 신상 후기 글 찾아서 칭찬 많은 것만 5개 골라 줘</li>
+<li>유튜브 리뷰 영상 자막에서 &#x27;협찬·제품 링크·광고&#x27; 언급이 있는지 확인해 줘</li>
+<li>웹에서 ○○ 가전 &#x27;AS 후기&#x27; 찾아서 불만 많은 부분만 정리해 줘</li>
+<li>유튜브에서 &#x27;자취 필수템&#x27; 영상 5개 자막 읽고 여러 영상에서 겹쳐 나온 물건만 뽑아 줘</li>
+<li>레딧에서 &#x27;best ○○ under $100&#x27; 글 찾아서 자주 언급되는 모델 이름 모아 줘</li>
+<li>웹에서 &#x27;○○ 단종·후속 모델&#x27; 소식 찾아서 지금 사도 되는지 정리해 줘</li>
+</ol>
+<h3>여행·맛집</h3>
+<ol>
+<li>레딧에서 &#x27;서울 겨울 여행&#x27; 글 찾아서 외국인이 꼽은 아쉬운 점 정리해 줘</li>
+<li>유튜브에서 &#x27;○○ 여행 브이로그&#x27; 3개 자막 읽고 동선·예산만 뽑아 줘</li>
+<li>유튜브 &#x27;○○ 맛집 웨이팅&#x27; 영상 자막에서 웨이팅 시간·추천 메뉴만 모아 줘</li>
+<li>레딧에서 &#x27;○○(도시) itinerary&#x27; 글 찾아서 3박 4일 코스 초안 만들어 줘</li>
+<li>웹에서 &#x27;○○ 겨울 축제 2026&#x27; 찾아서 날짜·장소·요금 표로 정리해 줘</li>
+<li>유튜브 &#x27;○○ 숙소 후기&#x27; 영상 자막에서 단점만 모아 줘</li>
+<li>레딧에서 &#x27;Korea travel mistakes&#x27; 글 찾아서 우리가 외국 손님 안내할 때 쓸 팁으로 바꿔 줘</li>
+<li>웹에서 &#x27;○○ 공항 가는 법&#x27; 찾아서 가장 싼 방법·빠른 방법 비교해 줘</li>
+<li>유튜브에서 &#x27;일본 겨울 여행 준비물&#x27; 영상 3개 자막 읽고 겹치는 준비물만 체크리스트로</li>
+<li>레딧 여행 글 제목들로 요즘 외국인이 한국에서 많이 가는 곳 순위 뽑아 줘</li>
+</ol>
+<h3>공부·강의 영상 요약</h3>
+<ol>
+<li>이 유튜브 강의(주소) 자막 읽고 3줄 요약 + 내가 할 일 목록 만들어 줘</li>
+<li>이 영상 자막에서 숫자·통계만 뽑아서 표로 정리해 줘</li>
+<li>영어 강연 영상 자막 읽고 한국어로 핵심 5문장 번역 요약해 줘</li>
+<li>이 영상 자막으로 시험 대비 퀴즈 10문제 만들어 줘</li>
+<li>유튜브에서 &#x27;엑셀 피벗&#x27; 강의 3개 찾아서 제일 짧고 쉬운 영상 골라 줘</li>
+<li>이 1시간짜리 영상 자막을 챕터별로 나눠 시간표처럼 정리해 줘</li>
+<li>이 영상 자막에서 처음 듣는 용어만 뽑아서 쉬운 말로 풀어 줘</li>
+<li>유튜브에서 &#x27;○○ 자격증 합격 후기&#x27; 5개 자막 읽고 공부 기간·교재 공통점 정리해 줘</li>
+<li>이 강연 자막으로 블로그 글 초안 써 줘 (출처 링크 포함)</li>
+<li>이 영상 두 개 자막 비교해서 주장이 다른 부분만 알려 줘</li>
+</ol>
+<h3>일·업무</h3>
+<ol>
+<li>경쟁 채널 최근 영상 10개 제목·조회수·올린 날짜 표로 정리해 줘</li>
+<li>유튜브에서 &#x27;○○ 업계 2026 전망&#x27; 영상 찾아서 자막 기준 핵심 주장 정리해 줘</li>
+<li>웹에서 우리 회사 이름 검색해서 최근 언급된 글 목록 만들어 줘</li>
+<li>레딧에서 &#x27;○○(우리 제품 분야) problems&#x27; 글 찾아서 고객 불만 유형 나눠 줘</li>
+<li>유튜브 세미나 영상 자막 읽고 회의록 형식으로 정리해 줘</li>
+<li>웹에서 &#x27;○○ 정부지원사업 2027&#x27; 찾아서 마감일·대상 표로 정리해 줘</li>
+<li>깃허브에서 &#x27;엑셀 자동화&#x27; 무료 도구 찾아서 별 많은 순으로 3개 비교해 줘</li>
+<li>유튜브에서 &#x27;○○ 영업 화법&#x27; 영상 3개 자막 읽고 바로 쓸 문장만 뽑아 줘</li>
+<li>웹에서 &#x27;○○ 업종 평균 단가&#x27; 글 찾아서 출처와 함께 범위만 정리해 줘</li>
+<li>레딧 &#x27;r/smallbusiness&#x27;에서 &#x27;○○&#x27; 관련 글 제목 모아서 고민 유형 정리해 줘</li>
+</ol>
+<h3>콘텐츠·마케팅</h3>
+<ol>
+<li>유튜브에서 &#x27;○○&#x27; 검색해서 조회수 높은 영상 10개 제목 패턴 분석해 줘</li>
+<li>인기 쇼츠 5개 자막 읽고 첫 3초 대사만 모아 줘</li>
+<li>경쟁 유튜버 영상 자막에서 자주 쓰는 표현·말버릇 뽑아 줘</li>
+<li>레딧에서 &#x27;○○&#x27; 관련 화제 글 찾아서 콘텐츠 아이디어 10개로 바꿔 줘</li>
+<li>유튜브 &#x27;○○ 리뷰&#x27; 영상들 자막에서 사람들이 제일 궁금해한 질문 모아 줘</li>
+<li>웹에서 이번 주 AI 새 소식 찾아서 카드뉴스 주제 5개 뽑아 줘</li>
+<li>깃허브 트렌딩에서 일반인도 쓸 만한 무료 도구 찾아서 소개 글 초안 써 줘</li>
+<li>유튜브 광고 영상 자막에서 후킹 문장만 뽑아서 유형별로 나눠 줘</li>
+<li>레딧에서 &#x27;○○ tips&#x27; 글 찾아서 한국 사람에게 낯선 팁만 골라 줘</li>
+<li>웹에서 &#x27;○○ 트렌드 2027&#x27; 리포트 글 찾아서 숫자만 출처와 함께 정리해 줘</li>
+</ol>
+<h3>육아·건강·생활</h3>
+<ol>
+<li>유튜브에서 &#x27;○개월 아기 수면&#x27; 영상 3개 자막 읽고 공통 조언만 정리해 줘</li>
+<li>레딧 육아 글에서 &#x27;○○&#x27; 고민 해외 부모 반응 모아 줘</li>
+<li>웹에서 &#x27;겨울 전기요금 아끼는 법&#x27; 찾아서 바로 할 수 있는 것만 5개</li>
+<li>유튜브 &#x27;홈트 초보&#x27; 영상 자막 읽고 하루 15분 루틴으로 만들어 줘</li>
+<li>웹에서 &#x27;○○ 지역 소아과 야간 진료&#x27; 찾아서 목록 만들어 줘</li>
+<li>유튜브 &#x27;집밥 반찬&#x27; 영상 자막에서 재료·순서만 레시피 카드로 정리해 줘</li>
+<li>레딧에서 &#x27;decluttering tips&#x27; 글 찾아서 정리 순서 체크리스트로 바꿔 줘</li>
+<li>유튜브 &#x27;이사 체크리스트&#x27; 영상 3개 자막 읽고 겹치는 할 일만 날짜순으로</li>
+<li>웹에서 &#x27;○○ 지원금 신청 방법&#x27; 찾아서 준비물·기간만 정리해 줘</li>
+<li>유튜브 &#x27;반려견 훈련&#x27; 영상 자막에서 하지 말라는 것만 모아 줘</li>
+</ol>
+<h3>돈·재테크 정보 (정보 정리만)</h3>
+<ol>
+<li>유튜브에서 &#x27;연말정산 2026&#x27; 영상 3개 자막 읽고 놓치기 쉬운 공제 항목만 정리해 줘</li>
+<li>웹에서 &#x27;청년 ○○ 통장&#x27; 조건 찾아서 표로 정리해 줘</li>
+<li>유튜브 &#x27;가계부 쓰는 법&#x27; 영상 자막에서 바로 따라 할 단계만 뽑아 줘</li>
+<li>웹에서 &#x27;○○ 카드 혜택 변경&#x27; 소식 찾아서 바뀐 것만 정리해 줘</li>
+<li>레딧 &#x27;personal finance&#x27; 글 제목으로 해외 사람들이 많이 하는 고민 유형 정리해 줘</li>
+<li>유튜브 &#x27;부업 후기&#x27; 영상 5개 자막 읽고 실제 수입·시간 말한 부분만 모아 줘</li>
+<li>웹에서 &#x27;○○ 세금 신고 기간&#x27; 찾아서 날짜·준비물 정리해 줘</li>
+<li>유튜브 &#x27;자취 생활비&#x27; 영상 자막에서 항목별 금액만 표로</li>
+<li>웹에서 &#x27;○○ 환급 신청&#x27; 방법 찾아서 순서대로 정리해 줘</li>
+<li>유튜브 &#x27;보험 리모델링&#x27; 영상 자막에서 체크하라는 항목만 모아 줘</li>
+</ol>
+<h3>AI·IT 새 소식</h3>
+<ol>
+<li>유튜브에서 &#x27;○○(새 AI 모델) 리뷰&#x27; 영상 5개 자막 읽고 장단점 정리해 줘</li>
+<li>깃허브에서 &#x27;○○&#x27; 저장소 읽고 무엇을 하는 도구인지 쉬운 말로 설명해 줘</li>
+<li>깃허브 저장소 이슈 읽고 요즘 사람들이 겪는 문제 정리해 줘</li>
+<li>레딧에서 &#x27;○○ vs ○○&#x27; (AI 도구 비교) 글 찾아서 해외 반응 정리해 줘</li>
+<li>웹에서 &#x27;○○ 출시&#x27; 공식 발표 찾아서 날짜·가격·바뀐 점 정리해 줘</li>
+<li>유튜브 &#x27;○○ 사용법&#x27; 영상 자막에서 단축키·명령어만 뽑아 줘</li>
+<li>깃허브에서 &#x27;한글 HWP&#x27; 관련 무료 도구 찾아서 별 많은 순으로 3개 비교해 줘</li>
+<li>V2EX 인기 글 읽고 중국 개발자들 사이 화제 정리해 줘</li>
+<li>유튜브에서 이번 주 올라온 AI 뉴스 영상 5개 자막 읽고 겹친 소식만 정리해 줘</li>
+<li>깃허브에서 &#x27;○○ 대체 무료 도구&#x27; 찾아서 설치 난이도 비교해 줘</li>
+</ol>
+<h3>취미·덕질</h3>
+<ol>
+<li>유튜브에서 &#x27;○○ 게임 공략&#x27; 영상 자막 읽고 단계별 공략표 만들어 줘</li>
+<li>레딧에서 &#x27;○○(드라마) reaction&#x27; 글 찾아서 해외 반응 요약해 줘</li>
+<li>유튜브 &#x27;캠핑 초보 장비&#x27; 영상 3개 자막에서 공통 추천 장비만</li>
+<li>유튜브 &#x27;기타 독학&#x27; 영상 자막에서 연습 순서만 4주 계획으로</li>
+<li>레딧에서 &#x27;K-pop&#x27; 관련 화제 글 제목으로 해외 팬 관심사 정리해 줘</li>
+<li>유튜브 &#x27;○○ 뜨개질 도안&#x27; 영상 자막에서 재료·단계만 정리해 줘</li>
+<li>웹에서 &#x27;○○ 콘서트 예매 일정&#x27; 찾아서 날짜·사이트 정리해 줘</li>
+<li>유튜브 &#x27;사진 잘 찍는 법&#x27; 영상 자막에서 폰 설정값만 모아 줘</li>
+<li>레딧에서 &#x27;best books 2026&#x27; 글 찾아서 자주 언급된 책 10권 뽑아 줘</li>
+<li>유튜브 &#x27;런닝 초보&#x27; 영상 자막에서 부상 막는 팁만 모아 줘</li>
+</ol>
+<h3>한 번에 끝내는 조합 질문</h3>
+<ol>
+<li>유튜브 영상 5개 + 레딧 글 제목 + 웹 후기까지 다 찾아서 &#x27;○○ 살까 말까&#x27; 결론 내 줘 (출처 링크 포함)</li>
+<li>이 영상 자막 요약 → 블로그 글 → 인스타 캡션까지 한 번에 써 줘</li>
+<li>경쟁 채널 영상 10개 자막 읽고 우리 채널이 안 다룬 주제만 뽑아 줘</li>
+<li>유튜브·레딧·웹에서 &#x27;○○&#x27; 단점만 모아서 FAQ 10개로 만들어 줘</li>
+<li>같은 제품 리뷰 영상 3개 자막 비교해서 광고 영상과 내돈내산 영상 구분해 줘</li>
+<li>웹 공식 발표 + 유튜브 리뷰 자막 + 깃허브 이슈로 &#x27;○○ 지금 써도 되나&#x27; 정리해 줘</li>
+<li>유튜브 강의 3개 자막 합쳐서 하나의 강의 노트로 만들어 줘</li>
+<li>레딧 해외 반응 + 국내 웹 후기 비교해서 차이점 표로</li>
+<li>유튜브 영상 자막에서 언급된 제품·도구 이름만 뽑아 웹에서 가격까지 붙여 줘</li>
+<li>매주 월요일마다 &#x27;○○&#x27; 유튜브 새 영상 자막 요약해서 보고서로 만들어 줘 (일정 기능과 함께)</li>
+</ol>
+<h2>잘 쓰는 요령 3개</h2>
+<ul>
+<li>&#x27;출처 링크 붙여서&#x27; 를 꼭 넣기. 어디서 읽었는지 바로 확인할 수 있어요.</li>
+<li>유튜브는 &#x27;자막 읽고&#x27; 라고 콕 집기. 제목만 보고 답하는 걸 막아요.</li>
+<li>리뷰 영상은 &#x27;광고·협찬 언급 있는지도 확인해 줘&#x27; 를 붙이기.</li>
+</ul>
+<p>AI 새 소식·꿀팁은 인스타 <b>@ai_monster.kr</b> 에서 계속 떠먹여 드릴게요.</p></main><script>
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+document.querySelectorAll('ul.ck li').forEach(function(li,i){var k='ck'+location.pathname+i;if(store(k)==='1')li.classList.add('on');
+ li.addEventListener('click',function(){li.classList.toggle('on');store(k,li.classList.contains('on')?'1':'0')})});
+document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(){var t=b.parentElement.querySelector('pre').innerText;
+ var done=function(){b.textContent='복사됨 ✓';setTimeout(function(){b.textContent='복사'},1600)};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,fb)}else fb();
+ function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){b.textContent='길게 눌러 복사'}a.remove()}})});
+</script></body></html>
